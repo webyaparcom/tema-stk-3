@@ -1518,7 +1518,8 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "logoH": "64px"
+        "logoH": "64px",
+        "logoimg": ""
       },
       "data": [],
       "id": "6bqcky",
@@ -3079,7 +3080,7 @@
       "local": "body",
       "desing": {
         "img": "stk-etkinlik.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Mavi Nehir Vakfı",
@@ -4143,8 +4144,8 @@
     {
       "name": "Sayfa Sekme — yatay sekme şeridi ve yükseltilmiş içerik kartı",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kenar-cizgili",
         "height": "200",
         "opacity": "0.5",
@@ -4243,7 +4244,7 @@
     {
       "name": "İletişim Kopyala Liste — tek dokunuşla kopyala",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "koyu-panel",
         "name": {
           "tr": "Bize ulaşın",
