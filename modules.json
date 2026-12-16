@@ -322,8 +322,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -342,8 +342,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1110,8 +1110,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1130,8 +1130,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1559,9 +1559,9 @@
         "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
         "accentText": "var(--mx-site-text, #111318)",
         "metin": {
-          "tr": "Mavi Nehir Vakfı; dere kenarı temizliği, fidan dikimi ve çevre eğitimi yürüten kurgusal bir demo kuruluştur. Kütük numarası (DEMO), faaliyet özeti ve mali özet sitede açıktır; üye ve bağışçı verisi açık rıza olmadan yayımlanmaz.",
-          "en": "Mavi Nehir Foundation is a fictional demo organisation running streamside clean-ups, tree planting and environmental education. Its registry number (DEMO), activity summary and financial summary are open on the site; member and donor data is never published without explicit consent.",
-          "ar": "مؤسسة النهر الأزرق منظمة تجريبية افتراضية تنفّذ تنظيف ضفاف الجداول وزراعة الأشجار والتعليم البيئي. رقم السجل (DEMO) وملخص الأنشطة والملخص المالي معلنة في الموقع؛ ولا تُنشر بيانات الأعضاء والمتبرعين دون موافقة صريحة."
+          "tr": "Mavi Nehir Vakfı; dere kenarı temizliği, fidan dikimi ve çevre eğitimi yürüten kurgusal bir demo kuruluştur. Kütük numarası, faaliyet özeti ve mali özet sitede açıktır; üye ve bağışçı verisi açık rıza olmadan yayımlanmaz.",
+          "en": "Mavi Nehir Foundation is a fictional demo organisation running streamside clean-ups, tree planting and environmental education. Its registry number, activity summary and financial summary are open on the site; member and donor data is never published without explicit consent.",
+          "ar": "مؤسسة النهر الأزرق منظمة تجريبية افتراضية تنفّذ تنظيف ضفاف الجداول وزراعة الأشجار والتعليم البيئي. رقم السجل وملخص الأنشطة والملخص المالي معلنة في الموقع؛ ولا تُنشر بيانات الأعضاء والمتبرعين دون موافقة صريحة."
         },
         "cta2_url": "faaliyetler",
         "stil": "duz",
@@ -2902,7 +2902,7 @@
         },
         "waMessage": {
           "tr": "Merhaba, demo siteniz üzerinden ulaşıyorum.",
-          "en": "Hello, I am reaching out via your demo site.",
+          "en": "Hello, I am reaching out via your",
           "ar": "مرحبًا، أتواصل معكم عبر موقعكم التجريبي."
         },
         "img": "stk-etkinlik.webp",
@@ -2952,7 +2952,7 @@
           "ar": "من متطوعينا"
         },
         "description": {
-          "tr": "Kurgusal demo alıntıları; gerçek kişi değildir, açık rıza olmadan yayımlanmaz.",
+          "tr": "; gerçek kişi değildir, açık rıza olmadan yayımlanmaz.",
           "en": "Fictional demo quotes; not real people — never published without explicit consent.",
           "ar": "اقتباسات تجريبية افتراضية؛ ليست لأشخاص حقيقيين ولا تُنشر دون موافقة صريحة."
         },
@@ -3485,7 +3485,7 @@
         },
         "description": {
           "tr": "İlgi alanınızı ve uygun günü seçin; talebiniz bu demo sitede yalnızca tarayıcınızda oluşturulur. Kişisel veri kaydedilmez.",
-          "en": "Choose an interest and a convenient day; on this demo site your request is created only in your browser. No personal data is stored.",
+          "en": "Choose an interest and a convenient day; on this your request is created only in your browser. No personal data is stored.",
           "ar": "اختر اهتمامك واليوم المناسب؛ يُنشأ طلبك في متصفحك فقط. لا تُحفظ بيانات شخصية."
         },
         "noscript": {
@@ -4397,8 +4397,8 @@
         "logo_maxh": "56px",
         "logo_plate": false,
         "about": {
-          "tr": "Mavi Nehir Vakfı: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)",
-          "en": "Mavi Nehir Foundation: environment and tree-planting work, volunteering and transparent donation information. (Demo site — no real donations)",
+          "tr": "Mavi Nehir Vakfı: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. ( — gerçek bağış alınmaz)",
+          "en": "Mavi Nehir Foundation: environment and tree-planting work, volunteering and transparent donation information. ( — no real donations)",
           "ar": "مؤسسة النهر الأزرق: أعمال البيئة وزراعة الأشجار والتطوع ومعلومات تبرع شفافة. (موقع تجريبي — لا تُقبل تبرعات حقيقية)"
         },
         "title_pages": {
