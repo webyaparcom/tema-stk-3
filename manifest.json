@@ -1,7 +1,7 @@
 {
   "name": "Mavi Nehir Vakfı",
   "short_name": "Mavi Nehir V",
-  "description": "Mavi Nehir Vakfı: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)",
+  "description": "Mavi Nehir Vakfı: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. ( — gerçek bağış alınmaz)",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
